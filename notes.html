@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Notes | Circuit & Signal Lab</title>
+        
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://w3.org' viewBox='0 0 24 24' fill='none' stroke='%230284c7' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><polyline points='22 12 18 12 15 21 9 3 6 12 2 12'/></svg>">
+
+    <meta name="description" content="Circuit & Signal Lab — Electronics & Telecommunications engineering hub featuring interactive calculators, oscilloscope simulator, study notes, and Arduino/PLC projects.">
+
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <header>
+        <nav>
+                <ul>
+                    <li>
+                        <a href="index.html" >
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                            Home
+                    </a>
+                </li>
+                <li>
+                    <a href="components.html">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+                            Components
+                    </a>
+                </li>
+                <li>
+                    <a href="projects.html">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                            Projects
+                    </a>
+                </li>
+                <li>
+                    <a href="notes.html" class="active">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            Study Notes
+                    </a>
+                </li>
+                <li>
+                    <a href="calculators.html">
+                            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+                            Calculators
+                    </a>
+                    </li>
+                    <li>
+                         <a href="index.html" class="logo">
+                            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                            </svg>
+                            Circuit<span>&amp;</span>Signal Lab
+                        </a>
+  
+                    </li>
+                                        <li>
+                        <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()" title="Switch Light/Dark Theme">
+                            🌙 Lab Mode
+                        </button>
+                    </li>
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Quick Study Notes</h2>
+            
+            <div class="search-bar">
+                <input type="text" id="note-search" onkeyup="filterNotes()" placeholder="Search notes (e.g., Ohm, filter, Nyquist)...">
+            </div>
+
+                        <div class="notes-list" id="notes-container">
+
+                <!-- Note 1: Ohm's Law & Electrical Power -->
+                <div class="note-item">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h3>1. Ohm's Law &amp; Electrical Power</h3>
+                        <span class="tag">DC Circuits</span>
+                    </div>
+                    <p><strong>V = I × R</strong> &nbsp;|&nbsp; <strong>P = V × I = I²R</strong> — Voltage (V) is directly proportional to current (I) across a constant resistance (R). Power (P) measures the rate of energy consumed or dissipated as heat in Watts (W).</p>
+                    <details class="project-details">
+                        <summary>View Worked Example</summary>
+                        <div class="details-content">
+                            <p><strong>Problem:</strong> A 12V DC supply powers a 470Ω LED current-limiting resistor. Find the current and power dissipated.<br>
+                            <strong>Solution:</strong> I = 12V / 470Ω = <strong>25.5 mA</strong> &nbsp;|&nbsp; P = 12V × 0.0255A = <strong>0.31 W</strong> (use a standard 0.5W resistor).</p>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Note 2: Kirchhoff's Laws (KCL & KVL) -->
+                <div class="note-item">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h3>2. Kirchhoff's Current &amp; Voltage Laws (KCL &amp; KVL)</h3>
+                        <span class="tag">Circuit Analysis</span>
+                    </div>
+                    <p><strong>KCL: ΣI<sub>in</sub> = ΣI<sub>out</sub></strong> (Charge conservation at a node) &nbsp;|&nbsp; <strong>KVL: ΣV<sub>loop</sub> = 0</strong> (Energy conservation around any closed loop). Essential for solving multi-branch networks and voltage dividers.</p>
+                    <details class="project-details">
+                        <summary>View Worked Example</summary>
+                        <div class="details-content">
+                            <p><strong>Problem:</strong> If 500 mA enters a junction and splits into two branches where Branch 1 carries 320 mA, what is the current in Branch 2?<br>
+                            <strong>Solution:</strong> By KCL, I<sub>2</sub> = 500 mA − 320 mA = <strong>180 mA</strong>.</p>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Note 3: RC Low-Pass & High-Pass Filters -->
+                <div class="note-item">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h3>3. RC Filter Cutoff Frequency (-3dB Point)</h3>
+                        <span class="tag">Analog Signals</span>
+                    </div>
+                    <p><strong>f<sub>c</sub> = 1 / (2πRC)</strong> — At the cutoff frequency, output voltage drops to <strong>70.7%</strong> (-3dB) of the input signal. Low-pass filters block high-frequency noise; high-pass filters block DC offset and low frequencies.</p>
+                    <details class="project-details">
+                        <summary>View Worked Example</summary>
+                        <div class="details-content">
+                            <p><strong>Problem:</strong> Find the cutoff frequency of an RC filter with R = 1 kΩ and C = 0.1 µF.<br>
+                            <strong>Solution:</strong> f<sub>c</sub> = 1 / (2 × 3.1416 × 1000 × 0.1×10<sup>-6</sup>) = <strong>1,591.5 Hz (1.59 kHz)</strong>.</p>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Note 4: Frequency, Wavelength & Electromagnetic Spectrum -->
+                <div class="note-item">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h3>4. Frequency, Wavelength &amp; Spectrum</h3>
+                        <span class="tag">Telecommunications</span>
+                    </div>
+                    <p><strong>λ = c / f</strong> (where c = 3 × 10<sup>8</sup> m/s) — Frequency (f) is the number of wave cycles per second (Hz), while wavelength (λ) is the physical distance between wave crests. Higher frequencies require shorter antennas.</p>
+                    <details class="project-details">
+                        <summary>View Worked Example</summary>
+                        <div class="details-content">
+                            <p><strong>Problem:</strong> Calculate the wavelength of an FM radio station broadcasting at 100 MHz.<br>
+                            <strong>Solution:</strong> λ = (3 × 10<sup>8</sup>) / (100 × 10<sup>6</sup>) = <strong>3.0 meters</strong> (Quarter-wave antenna = 0.75 m).</p>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Note 5: Modulation Techniques (AM, FM & Digital) -->
+                <div class="note-item">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h3>5. Analog &amp; Digital Modulation (AM, FM, ASK/FSK/PSK)</h3>
+                        <span class="tag">RF &amp; Broadcasting</span>
+                    </div>
+                    <p>Modulation embeds low-frequency information onto a high-frequency carrier wave for long-range wireless transmission. <strong>AM</strong> varies carrier amplitude; <strong>FM</strong> varies frequency (better noise immunity); digital systems use <strong>ASK, FSK, PSK, and QAM</strong>.</p>
+                    <details class="project-details">
+                        <summary>View Key Comparison</summary>
+                        <div class="details-content">
+                            <p><strong>AM vs FM:</strong> AM travels farther via skywave reflection but suffers from static noise. FM operates in VHF (88–108 MHz), offering crystal-clear audio because noise affects amplitude rather than frequency.</p>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Note 6: Nyquist Sampling Theorem & ADC -->
+                <div class="note-item">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h3>6. Nyquist Sampling Theorem &amp; Analog-to-Digital Conversion</h3>
+                        <span class="tag">Digital Telecom</span>
+                    </div>
+                    <p><strong>f<sub>s</sub> ≥ 2f<sub>max</sub></strong> — To convert an analog signal into digital bits without losing data (aliasing), the sampling rate (f<sub>s</sub>) must be at least twice the highest frequency component (f<sub>max</sub>) in the signal.</p>
+                    <details class="project-details">
+                        <summary>View Worked Example</summary>
+                        <div class="details-content">
+                            <p><strong>Problem:</strong> Human voice in telephony reaches up to 4 kHz. What is the minimum Nyquist sampling rate?<br>
+                            <strong>Solution:</strong> f<sub>s</sub> = 2 × 4 kHz = <strong>8 kHz (8,000 samples/second)</strong> — standard PCM telephone sampling rate.</p>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Note 7: Decibels (dB) & dBm Signal Gain/Loss -->
+                <div class="note-item">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h3>7. Decibels (dB) &amp; dBm Power Ratios</h3>
+                        <span class="tag">Signal Measurement</span>
+                    </div>
+                    <p><strong>Gain (dB) = 10 × log<sub>10</sub>(P<sub>out</sub> / P<sub>in</sub>)</strong> &nbsp;|&nbsp; <strong>P(dBm) = 10 × log<sub>10</sub>(P<sub>mW</sub>)</strong> — Decibels express huge signal gains or cable attenuation losses on a simple logarithmic scale. Every +3 dB doubles power; -3 dB halves power.</p>
+                    <details class="project-details">
+                        <summary>View Worked Example</summary>
+                        <div class="details-content">
+                            <p><strong>Problem:</strong> A transmitter outputs 100 mW of RF power. Convert this to dBm.<br>
+                            <strong>Solution:</strong> P(dBm) = 10 × log<sub>10</sub>(100) = 10 × 2 = <strong>+20 dBm</strong>.</p>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Note 8: PLC Ladder Logic & Industrial Sensors -->
+                <div class="note-item">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h3>8. PLC Ladder Logic &amp; Latching Circuits</h3>
+                        <span class="tag">Industrial Automation</span>
+                    </div>
+                    <p>Programmable Logic Controllers (PLCs) execute rungs top-to-bottom in continuous scan cycles. A <strong>Seal-In (Latch)</strong> places an output contact in parallel with a momentary Start button so a motor stays running until a Normally Closed (NC) Stop button breaks the circuit.</p>
+                    <details class="project-details">
+                        <summary>View Standard Latch Rule</summary>
+                        <div class="details-content">
+                            <p><strong>Safety Rule:</strong> Always wire physical Stop pushbuttons as <strong>Normally Closed (NC)</strong> so if a wire breaks or loses power, the machine fails safely and stops immediately.</p>
+                        </div>
+                    </details>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Circuit &amp; Signal Lab. Built by [ISHIMWE ELISSA] Electronics &amp; Telecommunications.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
